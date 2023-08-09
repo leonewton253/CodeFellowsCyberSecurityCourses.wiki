@@ -3,7 +3,8 @@
     * Software hacks target applications running in RAM
     * Firmware hacks may be considered both, or in between
 1. What are the two ways for spies to alter a computer’s hardware?
-    * BIOS Mod
+    * Hardware modification of the motherboard via a special purpose chip implanted between a processor
+    * Keyloggers installed in a keyboard and credentials intercepted at a later time. 
 1. Explain how the hack worked.
 1. How were investigators able to trace the chips back to the source?
 
