@@ -1,4 +1,8 @@
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
+    * Depends on the intended applications. If your running a gaming PC, where one application at a time is required to have the most power, then single thread performance is key to maximum framerates. But generally modern games recommend at least 4 cores now.
 1. What details are you looking for when finding a motherboard which fits your processor?
+    * The socket and chipset.
 1. What are the tradeoffs you’d evaluate while selecting a storage device?
+    * More speed or more storage. HDDs offer the most bang for the buck, while NVmes are the most expensive and offer insane speeds in the GBits per second! 2.5 inch SSDs are in the middle price wise.
 1. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with? 
+    * As a gamer I would start the conversation with the GPU. Do you have the latest Nvidia RTX or a budget AMD card? As for talking about the abstract workings of a PC, I would keep it simple. I use geekbench to compare chips performance and would only talk about the brand and type of cpu. I personally only use Apple silicon devices at the moment (AARCH 64) for their performance per watt power. No other personal computers (laptops) have the measured scores apple silcon chips do at the moment. Microsoft is making headways in ARM chips but their security record with their OS and fragmentation, prevent me from buying them for the foreseeable future.  
