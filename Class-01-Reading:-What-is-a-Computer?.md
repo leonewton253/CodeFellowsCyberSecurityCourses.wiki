@@ -16,5 +16,16 @@
 
 Edward Snowden's Book, "Permanent Record" details several intelligence hacks performed by NSA contractors, similar to those in the case study. I read this book back in 2020 and its very eye opening. I lost my notes on it but I will definitely re-read it. Anyone, including the NSA, could have bugged the motherboards. Or even an individual that planned on selling third party intelligence to retired intelligence community members.
 
+> "were connected to the baseboard management controller, a kind of superchip that administrators use to remotely log in to problematic 
+>  servers, giving them access to the most sensitive code even on machines that have crashed or are turned off."
+
+This is similar to intel management engine (IME). It may be the samething, the authors are just leaving out Intel's name not to damage its reputation. It works by getting artbituray code access to IME, which is a coprocessor that can run even when the main CPU is off and whatever operating system is fully shutdown and inactive. 
+
+
+https://www.blackhat.com/docs/eu-17/materials/eu-17-Goryachy-How-To-Hack-A-Turned-Off-Computer-Or-Running-Unsigned-Code-In-Intel-Management-Engine.pdf
+
+
+
+Further research:
 #People’s Liberation Army.
 
