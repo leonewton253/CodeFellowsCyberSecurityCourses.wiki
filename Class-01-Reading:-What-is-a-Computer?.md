@@ -33,8 +33,11 @@ Further research:
 
 [IMS14] Igor Skochinsky, Intel ME Secrets. Hidden code in your chipset and how to discover what exactly
 it does. Hex-Rays. RECON 2014.
+
 [STW17] Dmitry Sklyarov, ME: The Way of the Static Analysis. Troopers 2017.
+
 [FFS17] Dmitry Sklyarov, Intel ME: flash file system explained, Black Hat Europe, 2017.
+
 [IRR09] Alexander Tereshkin, Rafal Wojtczuk, Introducing Ring-3 Rootkits. Black Hat USA, 2009
 Las Vegas, NV.
 [SMT10] Vassilios Ververis, Security Evaluation of Intel’s Active Management Technology, Sweden 2010
