@@ -18,6 +18,7 @@ Edward Snowden's Book, "Permanent Record" details several intelligence hacks per
 
 > "were connected to the baseboard management controller, a kind of superchip that administrators use to remotely log in to problematic 
 >  servers, giving them access to the most sensitive code even on machines that have crashed or are turned off."
+>
 
 This is similar to intel management engine (IME). It may be the samething, the authors are just leaving out Intel's name not to damage its reputation. It works by getting artbituray code access to IME, which is a coprocessor that can run even when the main CPU is off and whatever operating system is fully shutdown and inactive. 
 
