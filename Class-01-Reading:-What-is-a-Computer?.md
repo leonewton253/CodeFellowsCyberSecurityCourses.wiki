@@ -30,6 +30,7 @@ https://www.blackhat.com/docs/eu-17/materials/eu-17-Goryachy-How-To-Hack-A-Turne
 
 Further research:
 #People’s Liberation Army.
+
 [IMS14] Igor Skochinsky, Intel ME Secrets. Hidden code in your chipset and how to discover what exactly
 it does. Hex-Rays. RECON 2014.
 [STW17] Dmitry Sklyarov, ME: The Way of the Static Analysis. Troopers 2017.
