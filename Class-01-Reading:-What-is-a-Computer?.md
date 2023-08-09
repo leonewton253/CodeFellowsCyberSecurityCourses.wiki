@@ -1,3 +1,7 @@
+Class reading of dubious article from bloomberg: https://archive.li/n3X0v
+
+Titled: The Big Hack: How China Used a Tiny Chip to Infiltrate U.S. Companies
+
 1. How is a hardware hack different than a software hack?
     * Hardware hacks involve modifying the physical circuits of a PC
     * Software hacks target applications running in RAM
@@ -6,7 +10,18 @@
     * Hardware modification of the motherboard via a special purpose chip implanted between a processor
     * Keyloggers installed in a keyboard and credentials intercepted at a later time. 
 1. Explain how the hack worked.
+    * Article has dubious claims and does not go into technical detail
 1. How were investigators able to trace the chips back to the source?
+    * ???
+1. Further reading and investigation debunks the article. Lack of clear sources and lack of clear technical understanding, along with China byass further discredits it.
+
+https://www.datacenterdynamics.com/en/news/years-later-bloomberg-doubles-down-disputed-supermicro-supply-chain-hack-story/
+
+> "Bloomberg’s story, as they have characterized it to us, is a mishmash of disparate and inaccurate allegations that date back many years," Supermicro said in a statement following the latest article.
+
+"It draws farfetched conclusions that once again don’t withstand scrutiny. Despite Bloomberg’s allegations about supposed cyber or national security investigations that date back 10 years, Supermicro has never been contacted by the US government, or by any of our partners or customers, about these alleged investigations. Bloomberg has produced no conclusions from these alleged investigations. Nor could Bloomberg confirm to us if any alleged investigation was even ongoing. To the contrary, several of the US government agencies Bloomberg claims had initiated investigations continue to use our products and have done so for years."
+>
+
 
 > There are two ways for spies to alter the guts of computer equipment. One, known as interdiction, consists of manipulating devices as 
  they’re in transit from manufacturer to customer. This approach is favored by U.S. spy agencies, according to documents leaked by former ? 
