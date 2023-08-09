@@ -30,4 +30,19 @@ https://www.blackhat.com/docs/eu-17/materials/eu-17-Goryachy-How-To-Hack-A-Turne
 
 Further research:
 #People’s Liberation Army.
+[IMS14] Igor Skochinsky, Intel ME Secrets. Hidden code in your chipset and how to discover what exactly
+it does. Hex-Rays. RECON 2014.
+[STW17] Dmitry Sklyarov, ME: The Way of the Static Analysis. Troopers 2017.
+[FFS17] Dmitry Sklyarov, Intel ME: flash file system explained, Black Hat Europe, 2017.
+[IRR09] Alexander Tereshkin, Rafal Wojtczuk, Introducing Ring-3 Rootkits. Black Hat USA, 2009
+Las Vegas, NV.
+[SMT10] Vassilios Ververis, Security Evaluation of Intel’s Active Management Technology, Sweden 2010
+TRITA-ICT-EX-2010:37.
+[PSTR14] Xiaoyu Ruan, Platform Embedded Security Technology Revealed: Safeguarding the Future of
+Computing with Intel Embedded Security and Management Engine, 2014, Apress, ISBN 978-1-
+4302-6572-6.
+[ASM17] Dmitriy Evdokimov, Alexander Ermolov, Maksim Malyutin, Intel AMT Stealth Breakthrough, Black
+Hat USA, 2017 Las Vegas, NV.
+[DMU17] Mark Ermolov, Maxim Goryachy, Disabling Intel ME 11 via undocumented mode,
+https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Intel-ME-disable-eng.pdf, 2017
 
