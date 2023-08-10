@@ -95,6 +95,7 @@ https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Intel-ME-disable-eng
 1. What is the CMOS battery?
 
 Sources:
+
 Today's [UEFI](https://en.wikipedia.org/wiki/UEFI) motherboards use [NVRAM](https://en.wikipedia.org/wiki/NVRAM) to store configuration data (NVRAM is a part of the UEFI flash ROM), but by many [OEMs](https://en.wikipedia.org/wiki/OEM)' design, the UEFI settings are still lost if the CMOS battery fails.
 
 https://www.geeksforgeeks.org/what-happens-when-we-turn-on-computer/
