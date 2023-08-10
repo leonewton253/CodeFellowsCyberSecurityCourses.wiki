@@ -91,11 +91,22 @@ https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Intel-ME-disable-eng
 1. What is the “Power On Self Test”?
     * This is the phase where the BIOS and CMOS ram (memory for bios chip) are checked. After this check , a test is done to make sure the CPU and memory are installed and powering on.
 1. What is the CMOS?
-    * 
+    * Complementary metal–oxide–semiconductor. A low power
 1. What is the CMOS battery?
+    * Keeps the CMOS powered, so BIOS settings can persist once the PC is shutdown or rebooted.
 
-Sources:
+Sources and Further Reading:
 
-Today's [UEFI](https://en.wikipedia.org/wiki/UEFI) motherboards use [NVRAM](https://en.wikipedia.org/wiki/NVRAM) to store configuration data (NVRAM is a part of the UEFI flash ROM), but by many [OEMs](https://en.wikipedia.org/wiki/OEM)' design, the UEFI settings are still lost if the CMOS battery fails.
+> Today's [UEFI](https://en.wikipedia.org/wiki/UEFI) motherboards use [NVRAM](https://en.wikipedia.org/wiki/NVRAM) to store configuration data (NVRAM is a part of the UEFI flash ROM), but by many [OEMs](https://en.wikipedia.org/wiki/OEM)' design, the UEFI settings are still lost if the CMOS battery fails.
+>
+Interesting that UEFI still relies on old sub systems tied to BIOS.
 
+> CMOS logic dissipates less power than NMOS logic circuits because CMOS dissipates power only when switching ("dynamic power"). On a typical [ASIC](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit) in a modern [90 nanometer](https://en.wikipedia.org/wiki/90_nanometer) process, switching the output might take 120 picoseconds, and happens once every ten nanoseconds. NMOS logic dissipates power whenever the transistor is on, because there is a current path from Vdd to Vss through the load resistor and the n-type network.
+
+Static CMOS gates are very power efficient because they dissipate nearly zero power when idle. Earlier, the power consumption of CMOS devices was not the major concern while designing chips. Factors like speed and area dominated the design parameters. As the CMOS technology moved below sub-micron levels the power consumption per unit area of the chip has risen tremendously.
+
+>
+
+https://en.wikipedia.org/wiki/Nonvolatile_BIOS_memory
 https://www.geeksforgeeks.org/what-happens-when-we-turn-on-computer/
+https://en.wikipedia.org/wiki/CMOS
