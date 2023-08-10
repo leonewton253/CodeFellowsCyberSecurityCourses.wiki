@@ -91,7 +91,7 @@ https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Intel-ME-disable-eng
 1. What is the “Power On Self Test”?
     * This is the phase where the BIOS and CMOS ram (memory for bios chip) are checked. After this check , a test is done to make sure the CPU and memory are installed and powering on.
 1. What is the CMOS?
-    * Complementary metal–oxide–semiconductor. A low power
+    * Complementary metal–oxide–semiconductor. A special low power circuit used to store setting and logic required in the POST phase of PCs.
 1. What is the CMOS battery?
     * Keeps the CMOS powered, so BIOS settings can persist once the PC is shutdown or rebooted.
 
