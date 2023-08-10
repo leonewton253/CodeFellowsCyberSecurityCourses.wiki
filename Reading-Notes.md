@@ -71,7 +71,7 @@ Hat USA, 2017 Las Vegas, NV.
 [DMU17] Mark Ermolov, Maxim Goryachy, Disabling Intel ME 11 via undocumented mode,
 https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Intel-ME-disable-eng.pdf, 2017
 
-# ### **Class 02**
+#  **Class 02**
 
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
     * Depends on the intended applications. If your running a gaming PC, where one application at a time is required to have the most power, then single thread performance is key to maximum framerates. But generally modern games recommend at least 4 cores now.
