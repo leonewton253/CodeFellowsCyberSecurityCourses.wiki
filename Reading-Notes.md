@@ -80,4 +80,21 @@ https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Intel-ME-disable-eng
 1. What are the tradeoffs you’d evaluate while selecting a storage device?
     * More speed or more storage. HDDs offer the most bang for the buck, while NVmes are the most expensive and offer insane speeds in the GBits per second! 2.5 inch SSDs are in the middle price wise.
 1. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with? 
-    * As a gamer I would start the conversation with the GPU. Do you have the latest Nvidia RTX or a budget AMD card? As for talking about the abstract workings of a PC, I would keep it simple. I use geekbench to compare chips performance and would only talk about the brand and type of cpu. I personally only use Apple silicon devices at the moment (AARCH 64) for their performance per watt power. No other personal computers (laptops) have the measured scores apple silcon chips do at the moment. Microsoft is making headways in ARM chips but their security record with their OS and fragmentation, prevent me from buying them for the foreseeable future.  
+    * As a gamer I would start the conversation with the GPU. Do you have the latest Nvidia RTX or a budget AMD card? As for talking about the abstract workings of a PC, I would keep it simple. I use geekbench to compare chips performance and would only talk about the brand and type of cpu. I personally only use Apple silicon devices at the moment (AARCH 64) for their performance per watt power. No other personal computers (laptops) have the measured scores apple silcon chips do at the moment. Microsoft is making headways in ARM chips but their security record with their OS and fragmentation, prevent me from buying them for the foreseeable future. 
+
+# Class 03 
+
+1. What is the BIOS?
+    * Basic Input Output System. A chip that runs simple tests to make sure the CPU, Memory and a working boot partition are found. In newer systems its called UEFI, and has security features tied to it.
+1. Use analogies from your previous background to explain what happens during the booting process?
+    * Like for my last in person W2 job, I had a list of subjobs to do before I performed my main job. I did the subjobs in an exact order everyday. I started by taking out the garbage built up in the backroom. Then mop the floor. Then clean the parking lot. Then changed the oil in the deep friers. I had to do all the subjobs before I could change the oil.
+1. What is the “Power On Self Test”?
+    * This is the phase where the BIOS and CMOS ram (memory for bios chip) are checked. After this check , a test is done to make sure the CPU and memory are installed and powering on.
+1. What is the CMOS?
+    * 
+1. What is the CMOS battery?
+
+Sources:
+Today's [UEFI](https://en.wikipedia.org/wiki/UEFI) motherboards use [NVRAM](https://en.wikipedia.org/wiki/NVRAM) to store configuration data (NVRAM is a part of the UEFI flash ROM), but by many [OEMs](https://en.wikipedia.org/wiki/OEM)' design, the UEFI settings are still lost if the CMOS battery fails.
+
+https://www.geeksforgeeks.org/what-happens-when-we-turn-on-computer/
