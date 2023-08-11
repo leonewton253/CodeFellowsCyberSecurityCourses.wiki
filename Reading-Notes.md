@@ -111,7 +111,7 @@ https://en.wikipedia.org/wiki/Nonvolatile_BIOS_memory
 https://www.geeksforgeeks.org/what-happens-when-we-turn-on-computer/
 https://en.wikipedia.org/wiki/CMOS
 
-# Class 4
+# Class 04
 
 1. What is Ubuntu?
     * Ubuntu is an Operating system composed of the Linux kernel and other GNU open-source components and software.
