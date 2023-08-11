@@ -110,3 +110,14 @@ Static CMOS gates are very power efficient because they dissipate nearly zero po
 https://en.wikipedia.org/wiki/Nonvolatile_BIOS_memory
 https://www.geeksforgeeks.org/what-happens-when-we-turn-on-computer/
 https://en.wikipedia.org/wiki/CMOS
+
+# Class 4
+
+1. What is Ubuntu?
+    * Ubuntu is an Operating system composed of the Linux kernel and other GNU open-source components and software.
+1. Why would you choose to install the LTS version over regular Ubuntu releases?
+    * The LTS version is the "Longterm Support" version. I would choose this version for mission critical applications, such as servers or commercial applications, i.e., in schools or businesses.
+1. What is the Ubuntu GNOME Shell?
+    * Ubuntu GNOME Shell is the GUI used on desktop Ubuntu installs. It is a slightly tweaked version of GNOME shell. It looks similar to OSX and "borrows" OSX's expose view.
+1. How do I install software from the command line?
+    * Sudo apt install
