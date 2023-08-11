@@ -121,3 +121,22 @@ https://en.wikipedia.org/wiki/CMOS
     * Ubuntu GNOME Shell is the GUI used on desktop Ubuntu installs. It is a slightly tweaked version of GNOME shell. It looks similar to OSX and "borrows" OSX's expose view.
 1. How do I install software from the command line?
     * Sudo apt install
+
+# Class 05
+
+1. Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today, when we have graphical interfaces?
+    * Shells: 
+      > Simply put, the shell is a program that takes commands from the keyboard and gives them to the operating system to perform.
+ 
+    * Terminal: GUI application used to access a shell
+    * CLI: The syntax of programs run using a shell
+    * Command Prompt: Windows version of a terminal
+1. What are the commands to change directories, list the file’s contents and rename/move files?
+    * CD (change directory), ls(list files), mv(move and/or rename)
+1. What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
+    * ~/ starts in the users home directory. "~" is a shortcut in a way for /home/username
+1. Explain what Linux is, using anything except English.
+    * Linux es un núcleo, creado y mantenido por Linus Torvalds. Se utiliza en miles de millones de dispositivos en todo el mundo.
+
+Sources:
+https://linuxcommand.org/lc3_lts0010.php
