@@ -134,7 +134,7 @@ https://en.wikipedia.org/wiki/CMOS
 1. What are the commands to change directories, list the file’s contents and rename/move files?
     * CD (change directory), ls(list files), mv(move and/or rename)
 1. What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
-    * ~/ starts in the users home directory. "~" is a shortcut in a way for /home/username
+    "* ~/" starts in the users home directory. "~" is a shortcut in a way for /home/username
 1. Explain what Linux is, using anything except English.
     * Linux es un núcleo, creado y mantenido por Linus Torvalds. Se utiliza en miles de millones de dispositivos en todo el mundo.
 
