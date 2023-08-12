@@ -170,6 +170,7 @@ Fascinating history: What one home router can do - [The WRT54GL](https://arstech
 1. What are the typical uses of the SSH protocol?
 1. How does the SSH protocol work?
 ![SSH_Protocol](https://www.ssh.com/hs-fs/hubfs/SSH_Client_Server.png?width=1112&name=SSH_Client_Server.png)
+
 1. How is the data kept safe when transmitted between the SSH client and server?
 What is SFTP?
 
