@@ -171,6 +171,7 @@ Fascinating history: What one home router can do - [The WRT54GL](https://arstech
 1. How does the SSH protocol work?
 1. How is the data kept safe when transmitted between the SSH client and server?
 What is SFTP?
+
 [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 1. What is Windows Remote Desktop Connection?
 1. What is RDP?
