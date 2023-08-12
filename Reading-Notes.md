@@ -167,14 +167,23 @@ Fascinating history: What one home router can do - [The WRT54GL](https://arstech
 
 [SSH Protocol](https://www.ssh.com/ssh/protocol/)
 1. What is the Secure Shell (SSH) Protocol?
+    * A secure way to login to another computer, usually through a shell.
 1. What are the typical uses of the SSH protocol?
+    * Installing software/Updates
+    * Editing files
+    * sending files
 1. How does the SSH protocol work?
 ![SSH_Protocol](https://www.ssh.com/hs-fs/hubfs/SSH_Client_Server.png?width=1112&name=SSH_Client_Server.png)
 
 1. How is the data kept safe when transmitted between the SSH client and server?
+    * Public-Private key based encryption such as RSA 2048.
 What is SFTP?
+    * Secure File transfer protocol. Sending files via SSH.
 
 [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 1. What is Windows Remote Desktop Connection?
+    * A GUI program built-in to Windows that allows you to connect to a PC running an RDP server.
 1. What is RDP?
+    * Remote Desktop Protocol. A protocol used to transmit audio, video and inputs over a network connection. 
 1. What is the RDP port number?
+    * Port 3389
