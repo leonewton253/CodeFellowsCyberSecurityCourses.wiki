@@ -164,6 +164,7 @@ Fascinating history: What one home router can do - [The WRT54GL](https://arstech
    * Yes
 
 # Class 07
+
 [SSH Protocol](https://www.ssh.com/ssh/protocol/)
 1. What is the Secure Shell (SSH) Protocol?
 1. What are the typical uses of the SSH protocol?
