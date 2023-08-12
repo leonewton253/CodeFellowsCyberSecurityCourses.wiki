@@ -140,3 +140,25 @@ https://en.wikipedia.org/wiki/CMOS
 
 Sources:
 https://linuxcommand.org/lc3_lts0010.php
+
+# Class 06
+
+Fascinating history: What one home router can do - [The WRT54GL](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
+
+1. What makes the Linksys WRT54GL famous?
+    * Its the rock start router that got people in WiFi at home and built up Linksys's brand name.
+1. Given it’s age, why do people continue to buy the Linksys WRT54GL?
+    * Its initial hype, reliability and continued support. Also, you can run custom firmware on it.
+1. What does the “WRT54GL” stand for in the name?
+    * "L" is for "Linux." WRT stands for “Wireless RouTer," while 54 indicates the speed in Mbps and G is for 802.11g.
+1. What did Linksys sell before routers?
+    * Wired router.
+1. When did Linksys preview their first consumer router?
+    * At COMDEX in 1999.
+1. Who suggested to name it a “router”?
+    * Bill Gates in 1999
+1. What happened when Cisco replaced the Linux-based firmware with the VxWorks platform?
+1. Why doesn’t the WRT54GL model need to be modified to abide by the new FCC rules?
+    * Its only 2.5 Ghz not 5 GHz
+1. Does the WRT54GL model still get updates from Linksys?
+   * Yes
