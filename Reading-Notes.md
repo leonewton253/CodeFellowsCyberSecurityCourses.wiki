@@ -187,3 +187,17 @@ What is SFTP?
     * Remote Desktop Protocol. A protocol used to transmit audio, video and inputs over a network connection. 
 1. What is the RDP port number?
     * Port 3389
+
+# Class 08
+
+[What is an ISO file?](https://www.lifewire.com/iso-file-2625923): Only read sections 1.1 - 1.4 inclusively.
+[ISO 9660](https://en.wikipedia.org/wiki/ISO_9660)
+
+1. What is an ISO File?
+    * A filesystem maintained by the International Organization for Standardization. An .iso file is mountable as a volume. 
+1. How do you write an ISO file to a CD, DVD, or removable media (like a thumb drive)?
+    * dd if=~/someiso.iso of=/dev/sda2 
+1. How do you create an ISO file?
+    * dd if=/dev/cdrom of=copyofcd.iso
+1. How do you mount an ISO file?
+    * mount ~/some.iso
