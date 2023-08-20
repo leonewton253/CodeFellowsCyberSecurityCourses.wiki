@@ -201,3 +201,18 @@ What is SFTP?
     * dd if=/dev/cdrom of=copyofcd.iso
 1. How do you mount an ISO file?
     * mount ~/some.iso
+
+# Class 09
+
+1. What is the Command Prompt?
+   * A program used to interact with an operating system's shell.
+1. How do I access the Command Prompt?
+   * You can open the start menu and search for "command prompt" or type in "cmd" in the run app.
+1. What are some of the most commonly used commands?
+   * CD: change directory
+   * DIR: Lists directories in current directory 
+   * DEL: deletes a file
+1. What is Windows Power Shell?
+   * A newer windows shell with scripting capabilities
+1. What is Windows Terminal?
+   * A newer application meant to replace the old command prompt app used in Windows to access it's shell
