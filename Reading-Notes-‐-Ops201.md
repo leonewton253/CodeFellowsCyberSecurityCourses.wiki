@@ -9,3 +9,5 @@
 1. What makes Bash scripting powerful and why is it considered scriptable?
     * Scripting allows automation.
 1. Bash scripting allows for customization, automation, and efficiency. Discuss methods or practices from your previous work experience or cultural background that aim to achieve similar goals in daily tasks.
+
+https://opensource.com/resources/what-bash
