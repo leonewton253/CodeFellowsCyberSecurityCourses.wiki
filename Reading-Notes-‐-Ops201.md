@@ -5,7 +5,7 @@
 1. How long does it usually take to use the System Restore tool in Windows?
     * 10 mins to 30 mins.
 1. How do you start a System Restore from the command prompt?
-    * 
+    * Use rstrui.exe utility by typing "rstrui.exe" in command prompt.
 1. What options are available if System Restore did not fix the problem?
     * You can do a fresh install of windows with a bootable USB drive.
 
