@@ -1,3 +1,16 @@
+# **Class 01**
+
+1. What is the purpose of the Windows System Restore tool?
+    * To create restore points and rollback system changes using restore points.
+1. How long does it usually take to use the System Restore tool in Windows?
+    * 10 mins to 30 mins.
+1. How do you start a System Restore from the command prompt?
+    * 
+1. What options are available if System Restore did not fix the problem?
+    * You can do a fresh install of windows with a bootable USB drive.
+
+https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131
+
 # **Class 02**
 
 1. What is the primary function of a shell in a computer’s operating system?
