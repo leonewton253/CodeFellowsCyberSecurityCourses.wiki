@@ -10,6 +10,7 @@
     * You can do a fresh install of windows with a bootable USB drive.
 
 https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131
+https://www.lifewire.com/how-to-start-system-restore-from-the-command-prompt-2624522
 
 # **Class 02**
 
