@@ -26,3 +26,13 @@ https://www.lifewire.com/how-to-start-system-restore-from-the-command-prompt-262
     * From previous experience as a janitor. Systematic Approach: Just like in data processing where tasks are approached systematically,   cleaning and maintenance routines should be systematized. This could mean having a specific schedule for different types of cleaning, such as daily sweeping, weekly deep cleaning, or monthly maintenance checks.Checklists and Standard Operating Procedures (SOPs): In my world, following algorithms and procedures ensures accuracy and consistency. Similarly, using checklists and SOPs for routine tasks can ensure no step is missed and standards are consistently met. Use of Technology for Efficiency: Leveraging technology, such as automated cleaning equipment or digital tools for tracking inventory of cleaning supplies, can save time and reduce manual labor, much like how automation is used in computing to streamline processes.
 
 https://opensource.com/resources/what-bash
+
+# **Class 03**
+
+
+1.  What role does the help desk professional play within an organization, particularly in relation to customers?
+1.      The article differentiates between hard and soft skills. In your culture or community, are there specific skills that are highly valued?   How do they compare to the skills mentioned in the article?
+1.      Why have security skills become more important in recent years for help desk technicians?
+1.      How do writing skills and critical thinking skills play a vital role in the work of help desk technicians?
+
+https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
