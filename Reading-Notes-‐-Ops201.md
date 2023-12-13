@@ -31,8 +31,12 @@ https://opensource.com/resources/what-bash
 
 
 1.  What role does the help desk professional play within an organization, particularly in relation to customers?
+    * The help-desk is seen as the face of an IT company to customers.
 1.  The article differentiates between hard and soft skills. In your culture or community, are there specific skills that are highly valued?   How do they compare to the skills mentioned in the article?
+    * Compassion and Empathy are very valuable soft skills in my community.
 1.  Why have security skills become more important in recent years for help desk technicians?
+    * The frequency and sophistication of cyberattacks, such as phishing, ransomware, and data breaches, have escalated. Help desk technicians often serve as the first line of defense in identifying and responding to these threats. They need to recognize potential security incidents and take appropriate actions to prevent or mitigate damage.
 1.  How do writing skills and critical thinking skills play a vital role in the work of help desk technicians?
+    * Writing skills are critical in keeping detailed and readable accounts of customer issues. Also, since communication is vital in help-desks, having a clear understanding of English is important to understanding the customers problem and helping the customer work through a problem. Critical thinking skill help speed up the solution process and instill a sense of confidence in the customer and thus the image of the organization. 
 
 https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
