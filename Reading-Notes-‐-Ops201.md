@@ -23,10 +23,6 @@ https://www.lifewire.com/how-to-start-system-restore-from-the-command-prompt-262
 1. What makes Bash scripting powerful and why is it considered scriptable?
     * Scripting allows automation.
 1. Bash scripting allows for customization, automation, and efficiency. Discuss methods or practices from your previous work experience or cultural background that aim to achieve similar goals in daily tasks.
-    * From prevision experience as a janitor. Systematic Approach: Just like in data processing where tasks are approached systematically, cleaning and maintenance routines should be systematized. This could mean having a specific schedule for different types of cleaning, such as daily sweeping, weekly deep cleaning, or monthly maintenance checks.
-
-Checklists and Standard Operating Procedures (SOPs): In my world, following algorithms and procedures ensures accuracy and consistency. Similarly, using checklists and SOPs for routine tasks can ensure no step is missed and standards are consistently met.
-
-Use of Technology for Efficiency: Leveraging technology, such as automated cleaning equipment or digital tools for tracking inventory of cleaning supplies, can save time and reduce manual labor, much like how automation is used in computing to streamline processes.
+    * From previous experience as a janitor. Systematic Approach: Just like in data processing where tasks are approached systematically,   cleaning and maintenance routines should be systematized. This could mean having a specific schedule for different types of cleaning, such as daily sweeping, weekly deep cleaning, or monthly maintenance checks.Checklists and Standard Operating Procedures (SOPs): In my world, following algorithms and procedures ensures accuracy and consistency. Similarly, using checklists and SOPs for routine tasks can ensure no step is missed and standards are consistently met. Use of Technology for Efficiency: Leveraging technology, such as automated cleaning equipment or digital tools for tracking inventory of cleaning supplies, can save time and reduce manual labor, much like how automation is used in computing to streamline processes.
 
 https://opensource.com/resources/what-bash
