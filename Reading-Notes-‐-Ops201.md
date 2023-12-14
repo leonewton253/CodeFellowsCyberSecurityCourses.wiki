@@ -44,11 +44,11 @@ https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
 # **Class 03**
 
 1.  What should you do if multiple issues are happening simultaneously during troubleshooting?
-    *When multiple issues occur simultaneously during troubleshooting, it is recommended to break them up into individual problems and troubleshoot each one separately.
+    * When multiple issues occur simultaneously during troubleshooting, it is recommended to break them up into individual problems and troubleshoot each one separately.
 1.  What should be done once a successful solution has been identified during the troubleshooting process?
-    *Once a successful solution is identified, it should be implemented carefully, considering the impact on production systems and preparing contingency plans.
+    * Once a successful solution is identified, it should be implemented carefully, considering the impact on production systems and preparing contingency plans.
 1.  What are the benefits of documenting the entire troubleshooting process in a knowledge base?
-    *Documenting the entire troubleshooting process in a knowledge base is beneficial as it helps in resolving similar issues in the future, aids in training, and improves organizational knowledge sharing.
+    * Documenting the entire troubleshooting process in a knowledge base is beneficial as it helps in resolving similar issues in the future, aids in training, and improves organizational knowledge sharing.
 1.  Think about a technological device particularly popular in your culture or community. Imagine a scenario where issues arise: how would you apply CompTIA A+ troubleshooting methodology to help, while considering the end-user’s cultural background?
-    *I would make sure to ask if something I said or do was offensive.
+    * I would make sure to ask if something I said or do was offensive.
 
