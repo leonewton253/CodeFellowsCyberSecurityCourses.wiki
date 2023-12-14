@@ -40,3 +40,11 @@ https://opensource.com/resources/what-bash
     * Writing skills are critical in keeping detailed and readable accounts of customer issues. Also, since communication is vital in help-desks, having a clear understanding of English is important to understanding the customers problem and helping the customer work through a problem. Critical thinking skill help speed up the solution process and instill a sense of confidence in the customer and thus the image of the organization. 
 
 https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
+
+# **Class 03**
+
+1.     What should you do if multiple issues are happening simultaneously during troubleshooting?
+1.     What should be done once a successful solution has been identified during the troubleshooting process?
+1.     What are the benefits of documenting the entire troubleshooting process in a knowledge base?
+1.     Think about a technological device particularly popular in your culture or community. Imagine a scenario where issues arise: how would you apply CompTIA A+ troubleshooting methodology to help, while considering the end-user’s cultural background?
+
