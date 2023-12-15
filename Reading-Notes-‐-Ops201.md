@@ -52,3 +52,16 @@ https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
 1.  Think about a technological device particularly popular in your culture or community. Imagine a scenario where issues arise: how would you apply CompTIA A+ troubleshooting methodology to help, while considering the end-user’s cultural background?
     * I would make sure to ask if something I said or do was offensive.
 
+# **Class 05**
+
+
+1. How can you list the files in the current directory using the command prompt?
+    * dir
+1. How might the “sfc” command and the “gpupdate” command help in troubleshooting on Windows?
+    * Sfc will scan through all of those important files, locate any that may be damaged, and repair any of those damaged files. There may be times when the system administrator would like to force a particular set of updates on a computer, perhaps in the middle of the day after someone has already logged in. To be able to do that, they can use the gpupdate command, which will force a group policy update to a computer.
+1. What advantages does the “robocopy” command offer over the “xcopy” command, and why is it useful for file transfers in certain situations?
+    * Robocopy can resume copying after network disruptions, making it reliable for transferring large files over unstable networks. It can copy files in parallel using multiple threads, speeding up the transfer process.
+1. Think about any real-life scenarios from your cultural context where the use of command line tools could be beneficial. Describe one such scenario and explain how a specific command line tool would help address the situation.
+    * In a rural area where internet access is limited, farmers could use command line tools for efficient data management. For instance, a farmer maintaining records of crop yields, weather patterns, and market prices might use the "grep" command to quickly search through large text files.
+
+https://www.professormesser.com/professor-messer-archives/220-1002/microsoft-command-line-tools/
