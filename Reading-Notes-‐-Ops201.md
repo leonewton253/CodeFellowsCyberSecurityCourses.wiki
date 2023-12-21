@@ -69,20 +69,7 @@ https://www.professormesser.com/professor-messer-archives/220-1002/microsoft-com
 # **Class 06**
 
 1.  What are the five main sections included in the Windows Defender Security Center, and what functionalities do they offer?
-    *    Virus & threat protection:
-        Functionality: This section provides settings and reports on the status of your antivirus protection. It includes the scanning options for Windows Defender Antivirus or any third-party antivirus software you have installed. Users can run different types of scans, view the results of a scan, and get updates on the latest protection from viruses, malware, and other threats.
-
-    Account protection:
-        Functionality: Account protection focuses on user account security. It provides recommendations and settings for improving the security of your account details and sign-in options. This may include managing dynamic lock features, setting up Windows Hello for faster and more secure sign-ins, and monitoring account privileges and user access.
-
-    Firewall & network protection:
-        Functionality: This area provides information on the network connections and active Windows Firewall settings. It includes options to configure firewall settings for different network profiles (like private, public, or domain networks), allows users to allow or block specific apps through the firewall, and provides troubleshooting links for network and internet connections.
-
-    App & browser control:
-        Functionality: This section deals with the settings for Windows Defender SmartScreen, which helps protect your device from potentially dangerous apps, files, websites, and downloads. It offers control over reputation-based protection settings, helping to check apps and files, block potentially unwanted apps, and manage Edge browser protections.
-
-    Device security:
-        Functionality: Device security provides status reporting and settings for hardware-based security features. This might include core isolation details, secure boot, and other security features that help protect the core parts of your device from attacks. This section is particularly focused on offering options that utilize hardware capabilities to enhance security.
+    *    Virus & threat protection: Functionality: This section provides settings and reports on the status of your antivirus protection. It includes the scanning options for Windows Defender Antivirus or any third-party antivirus software you have installed. Users can run different types of scans, view the results of a scan, and get updates on the latest protection from viruses, malware, and other threats. Account protection: Functionality: Account protection focuses on user account security. It provides recommendations and settings for improving the security of your account details and sign-in options. This may include managing dynamic lock features, setting up Windows Hello for faster and more secure sign-ins, and monitoring account privileges and user access. Firewall & network protection: App & browser control: Functionality: This section deals with the settings for Windows Defender SmartScreen, which helps protect your device from potentially dangerous apps, files, websites, and downloads. It offers control over reputation-based protection settings, helping to check apps and files, block potentially unwanted apps, and manage Edge browser protections. Device security: Functionality: Device security provides status reporting and settings for hardware-based security features. This might include core isolation details, secure boot, and other security features that help protect the core parts of your device from attacks. This section is particularly focused on offering options that utilize hardware capabilities to enhance security.
 1.  What information does the “Device performance & health” section provide, and how can you access it?
     *The "Device performance & health" section typically provides information about the overall health and performance of your computer or device. This feature is commonly found in Windows operating systems, and it can help you identify and address issues that may affect your device's performance. You can access it in settings.
 1.  How does the Windows Defender Security Center notify you of issues that require your attention?
