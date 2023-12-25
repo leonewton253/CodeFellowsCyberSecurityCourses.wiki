@@ -84,9 +84,14 @@ https://www.thewindowsclub.com/windows-defender-security-center
 # **Class 07**
 
 1.  What is the difference between Bash and PowerShell?
+    * Bash is open-source software and used under Linux. PowerShell is proprietary and used as a shell under Windows. Each has completly different syntax but commands and functionality do overlap.
 1.  In what scenarios or environments can you use PowerShell? Name some major platforms where PowerShell is supported.
+    * Windows 10, Windows XP, Windows Server.
 1.  List at least three reasons why learning PowerShell could be beneficial for your career and environment.
+    * PowerShell can increase productivity. It can help you land jobs where it is needed.
 1.  How can PowerShell’s automation capabilities improve efficiency and reduce manual errors?
+    * PowerShell allows administrators to write scripts to automate routine and repetitive tasks. This means complex sequences of commands can be executed with a single script run. Automating these tasks reduces the time and effort required to perform them and eliminates the possibility of human error in executing each step correctly.
 1.  Think about a situation where you might use PowerShell in your everyday life or job. How could PowerShell help you accomplish a specific task or solve a problem?
+    * You could write a PowerShell script that connects to each computer on the network, checks for pending updates, and applies them if necessary. This script could be run on a regular schedule, ensuring that all machines are always up-to-date without requiring manual intervention.
 
 
